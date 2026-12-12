@@ -25,7 +25,7 @@ On a valid submit, `useSubmit` waits 2 seconds. It then returns an error when `M
 - Font Awesome 7.3.1 for the icons.
 - Vite 8.3.8 with `@vitejs/plugin-react` 6.3.0 for the dev server and the build.
 - TypeScript 6.0.3 type-checks the JavaScript sources through `checkJs`.
-- Jest 30.5.2 with ts-jest 29.4.15 and Testing Library for the tests, and ESLint 10.14.0 with React Hooks rules.
+- Jest 30.5.2 with ts-jest 29.4.15 and Testing Library for the tests, and ESLint 10.17.0 with React Hooks rules.
 
 ## Run it
 
