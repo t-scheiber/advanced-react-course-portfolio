@@ -4,7 +4,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 const pkg=JSON.parse(fs.readFileSync('package.json','utf8'));
 const lock=JSON.parse(fs.readFileSync('package-lock.json','utf8'));
-assert.equal(pkg.packageManager,'npm@12.0.2');assert.equal(pkg.engines.node,'>=22.23.2 <23');assert.equal(lock.lockfileVersion,3);
+assert.equal(pkg.packageManager,'npm@12.2.3');assert.equal(pkg.engines.node,'>=22.23.2 <25');assert.equal(lock.lockfileVersion,3);
 assert.deepEqual(lock.packages[''].dependencies,pkg.dependencies);assert.deepEqual(lock.packages[''].devDependencies,pkg.devDependencies);
 for(const [name,version] of Object.entries({...pkg.dependencies,...pkg.devDependencies})){
  assert.match(version,/^\d+\.\d+\.\d+$/);assert.equal(lock.packages[`node_modules/${name}`].version,version);

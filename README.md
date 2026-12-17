@@ -23,13 +23,13 @@ On a valid submit, `useSubmit` waits 2 seconds. It then returns an error when `M
 - React 19.3.1 and Chakra UI 3.38.0, using the v3 `ChakraProvider` with `defaultSystem`.
 - Formik 2.4.9 and Yup 1.7.1 for the contact form.
 - Font Awesome 7.3.1 for the icons.
-- Vite 8.3.8 with `@vitejs/plugin-react` 6.3.0 for the dev server and the build.
+- Vite 8.4.3 with `@vitejs/plugin-react` 6.3.1 for the dev server and the build.
 - TypeScript 6.0.3 type-checks the JavaScript sources through `checkJs`.
 - Jest 30.5.2 with ts-jest 29.4.15 and Testing Library for the tests, and ESLint 10.17.0 with React Hooks rules.
 
 ## Run it
 
-Use Node 22.23.2 and npm 12.0.2, as set in `package.json`.
+Use Node 22.23.2 or newer, up to Node 24, and npm 12.2.3, as set in `package.json`.
 
 ```sh
 npm ci --ignore-scripts --strict-peer-deps --engine-strict
