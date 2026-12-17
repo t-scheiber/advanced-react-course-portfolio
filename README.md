@@ -29,7 +29,7 @@ On a valid submit, `useSubmit` waits 2 seconds. It then returns an error when `M
 
 ## Run it
 
-Use Node 22.23.2 and npm 12.0.2, as set in `package.json`.
+Use Node 22.23.2 or newer, up to Node 24, and npm 12.2.3, as set in `package.json`.
 
 ```sh
 npm ci --ignore-scripts --strict-peer-deps --engine-strict
